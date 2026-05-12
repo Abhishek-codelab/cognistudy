@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Vault - CogniStudy</title>
+
+    <link rel="stylesheet" href="notes-vault.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                🧠 CogniStudy
+            </div>
+
+            <nav class="nav-links">
+
+                <a href="dashboard.html">
+                    📊 Dashboard
+                </a>
+
+                <a href="study-planner.html">
+                    🗓️ Study Planner
+                </a>
+
+                <a href="performance.html">
+                    📈 Performance
+                </a>
+
+                <a href="community.html">
+                    👥 Community
+                </a>
+
+                <a class="active" href="notes-vault.html">
+                    📚 Notes Vault
+                </a>
+
+                <a href="settings.html">
+                    ⚙️ Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+    </aside>
+
+
+
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1 class="title">
+                    📚 Notes Vault
+                </h1>
+
+                <p class="subtitle">
+                    Store notes, PDFs, formulas and AI resources
+                </p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <button class="back-btn">
+                    ← Back
+                </button>
+
+                <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                    + Upload Notes
+                </button>
+
+                <input type="file" id="fileInput">
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <input type="text" placeholder="Search notes, PDFs, formulas...">
+
+        </div>
+
+
+
+
+
+        <!-- STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <h1>12</h1>
+                <p>Total Notes</p>
+            </div>
+
+            <div class="stat-card">
+                <h1>5</h1>
+                <p>Subjects</p>
+            </div>
+
+            <div class="stat-card">
+                <h1>3</h1>
+                <p>PDF Files</p>
+            </div>
+
+            <div class="stat-card">
+                <h1>18MB</h1>
+                <p>Storage Used</p>
+            </div>
+
+            <div class="stat-card">
+                <h1>AI</h1>
+                <p>Mindmap Converter</p>
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- FILTERS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active">
+                All
+            </button>
+
+            <button class="filter-btn">
+                PDF
+            </button>
+
+            <button class="filter-btn">
+                Notes
+            </button>
+
+            <button class="filter-btn">
+                Formula
+            </button>
+
+            <button class="filter-btn">
+                AI Mindmap
+            </button>
+
+        </div>
+
+
+
+
+
+        <!-- NOTES GRID -->
+
+        <div class="notes-grid">
+
+            <!-- CARD 1 -->
+
+            <div class="note-card">
+
+                <div class="menu">
+                    ⋮
+                </div>
+
+                <div class="note-icon">
+                    📘
+                </div>
+
+                <h2>
+                    DSA Revision Notes
+                </h2>
+
+                <p>
+                    Arrays, trees and graph revision notes.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        #DSA
+                    </span>
+
+                    <span class="tag">
+                        #Revision
+                    </span>
+
+                </div>
+
+                <div class="note-footer">
+
+                    <span class="note-date">
+                        2 days ago
+                    </span>
+
+                    <button class="open-btn">
+                        Open
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- CARD 2 -->
+
+            <div class="note-card">
+
+                <div class="menu">
+                    ⋮
+                </div>
+
+                <div class="note-icon">
+                    📄
+                </div>
+
+                <h2>
+                    Physics Formula Sheet
+                </h2>
+
+                <p>
+                    Complete optics and mechanics formulas.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        #Physics
+                    </span>
+
+                    <span class="tag">
+                        #Formula
+                    </span>
+
+                </div>
+
+                <div class="note-footer">
+
+                    <span class="note-date">
+                        Today
+                    </span>
+
+                    <button class="open-btn">
+                        Open
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- CARD 3 -->
+
+            <div class="note-card">
+
+                <div class="menu">
+                    ⋮
+                </div>
+
+                <div class="note-icon">
+                    🧠
+                </div>
+
+                <h2>
+                    AI Prompt Library
+                </h2>
+
+                <p>
+                    Smart prompts for productivity and AI tools.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">
+                        #AI
+                    </span>
+
+                    <span class="tag">
+                        #Prompt
+                    </span>
+
+                </div>
+
+                <div class="note-footer">
+
+                    <span class="note-date">
+                        1 week ago
+                    </span>
+
+                    <button class="open-btn">
+                        Open
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+<script src="notes-vault.js"></script>
+
+</body>
+</html>

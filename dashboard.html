@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard - CogniStudy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+<aside class="sidebar">
+
+    <!-- LOGO -->
+    <h2 class="logo">📘 CogniStudy</h2>
+
+    <!-- MENU -->
+    <ul class="menu">
+        <li class="active"><a href="dashboard.html">📊 Dashboard</a></li>
+
+        <li><a href="study-planner.html">📅 Study Planner</a></li>
+        
+        <li><a href="performance.html">📈 Performance</a></li>
+        <li><a href="notes-vault.html">📚 Notes Vault</a></li>
+        <li>🤖 AI Tutor</li>
+        <li><a href="community.html">👥 Community</a></li>
+        <li><a href="settings.html" class="active">⚙ Settings</a></li>
+    </ul>
+
+    <!-- PROFILE (BOTTOM LEFT) -->
+    <div class="profile">
+
+        <div class="profile-info">
+            <div class="avatar">👤</div>
+
+            <div>
+                <p id="usernameSidebar">User</p>
+                <span>🔥 Streak: 1 day</span>
+            </div>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Sign Out</button>
+
+    </div>
+
+</aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <!-- <div class="topbar">
+            <div class="target">Today's Target: <strong>4.5 / 6 hrs</strong></div>
+        </div> -->
+
+        <!-- HEADER -->
+        <h1>Welcome back, <span id="username"></span> 👋</h1>
+        <p class="quote">"Don't let what you cannot do interfere with what you can do."</p>
+
+        <!-- STATS -->
+        <div class="stats">
+
+            <div class="card">
+                <div class="icon">🎯</div>
+                <p>Today's Target</p>
+                <h2 id="targetDisplay">0 / 0 hrs</h2>
+                <button class="manual-entry" onclick="openStudyPopup()">
+        + Add Study
+    </button>
+                <div class="progress-bar"><div class="progress"></div></div>
+            </div>
+
+            <div class="card">
+                <div class="icon">⏱</div>
+                <p>Focus Hours</p>
+                <h2>8.0 hrs</h2>
+            </div>
+
+            <div class="card">
+                <div class="icon">📈</div>
+                <p>Productivity</p>
+                <h2>85%</h2>
+
+            </div>
+
+                <div class="card achievements-card">
+                    <div class="icon">🏆</div>
+                    <p>Achievements</p>
+
+                    <h2 id="badgeCount">0 Badges</h2>
+                    <div id="badgeList"></div>
+                </div>
+
+                <!-- popup -->
+                <div id="badgePopup" class="badge-popup hidden"></div>           
+
+        </div>
+
+        <!-- GRID -->
+        <div class="grid">
+
+            <!-- TIMER -->
+            <div class="timer-box">
+
+                <h3>Focus Mode</h3>
+
+                <div class="timer-modes">
+                    <button class="mode active" onclick="setMode(25, 'pomodoro', this)">Pomodoro</button>
+                        <button class="mode" onclick="setMode(5, 'short', this)">Short</button>
+                        <button class="mode" onclick="setMode(15, 'long', this)">Long</button>
+                        <button class="mode" onclick="openCustomTimer()">Custom</button>
+                    
+                </div>
+
+                <h1 id="timer">25:00</h1>
+
+                <div class="controls">
+                    <button onclick="resetTimer()">⟲</button>
+                    <button onclick="startTimer()" class="play">▶</button>
+                    <button onclick="pauseTimer()">⏸</button>
+                </div>
+
+                <p class="timer-info">25m Goal • Deep Work</p>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+            <div class="right-panel">
+
+                <!-- DEADLINES -->
+                <div class="deadlines">
+                    <div class="deadline-header">
+                        <h3>📅 Deadlines</h3>
+                        <button onclick="goToAddDeadline()">+</button>
+                    </div>
+
+                    <div id="deadlineList">
+                        <p class="empty">No deadlines yet</p>
+                    </div>
+                </div>
+
+                <!-- TIP -->
+                <div class="tip">
+                    <h3>💡 Pro Tip</h3>
+                    <p>Using Pomodoro increases focus by 40%. Consistency is key.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="actions">
+            <button>✨ AI Planner</button>
+            <button>💬 Ask Tutor</button>
+            <button>👥 Join Room</button>
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<!-- YESTERDAY STUDY POPUP -->
+ 
+<div id="studyPopup" class="popup hidden">
+    <div class="popup-box">
+
+        <h3>📊 Daily Update</h3>
+        <p>Enter yesterday's study & today's goal</p>
+
+        <input type="text" id="subject" placeholder="Subject">
+        <input type="number" id="hours" placeholder="Yesterday hours">
+        <input type="number" id="todayTarget" placeholder="Today's Target">
+
+        <button onclick="saveStudy()">Save Entry</button>
+        <button onclick="closePopup()">← Back</button>
+
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
