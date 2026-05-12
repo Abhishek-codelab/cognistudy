@@ -1,0 +1,266 @@
+.planner-container {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.planner-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.planner-sub {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.planner-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full {
+    grid-column: span 2;
+}
+
+.form-group label {
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #94a3b8;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #020617;
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+.generate-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.generate-btn:hover {
+    opacity: 0.9;
+}
+
+.output-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 14px;
+    min-height: 200px;
+    line-height: 1.6;
+    color: #e2e8f0;
+}
+
+
+.plan-output {
+    margin-top: 25px;
+    min-height: 220px;
+}
+
+.plan-header {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #a78bfa;
+}
+
+#loading {
+    color: #aaa;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+    0% {opacity: 0.4;}
+    50% {opacity: 1;}
+    100% {opacity: 0.4;}
+}
+
+.day-plan {
+    background: #1f2a40;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.day-plan strong {
+    color: #8b5cf6;
+}
+
+
+.loading-box {
+    padding: 20px;
+    text-align: center;
+    color: #a78bfa;
+    animation: pulse 1.2s infinite;
+}
+.day-box {
+    background: #1f2a40;
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 12px;
+    border-left: 4px solid #8b5cf6;
+}
+
+.ai-header {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #8b5cf6;
+}
+
+.container {
+    transition: 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(139,92,246,0.15);
+}
+
+
+input, select {
+    transition: 0.25s;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+input:hover, select:hover {
+    border-color: #8b5cf6;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #8b5cf6;
+    box-shadow: 0 0 10px rgba(139,92,246,0.4);
+}
+
+
+button {
+    transition: 0.3s;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139,92,246,0.4);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+
+.plan-output {
+    transition: 0.3s;
+}
+
+.plan-output:hover {
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.day-box {
+    transition: 0.25s;
+}
+
+.day-box:hover {
+    transform: translateY(-3px);
+    background: #24314a;
+}
+
+
+.day-title {
+    font-weight: bold;
+    color: #8b5cf6;
+    margin-bottom: 6px;
+}
+
+.day-content {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.motivation {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(139,92,246,0.1);
+    text-align: center;
+    color: #a78bfa;
+}
+
+.generate-btn {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.generate-btn:active {
+    transform: scale(0.95);
+}
+
+
+
+.ai-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 16px;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(139,92,246,0.15);
+}
+
+.ai-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #a78bfa;
+}
+
+.robot {
+    font-size: 20px;
+}
+
+.ai-message {
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+
+
+.loading-dots {
+    opacity: 0.7;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
